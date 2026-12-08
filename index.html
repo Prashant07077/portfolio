@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>JOB APPLICATION FORM</h1>
+    <p>please fill out the form carefully to apply for the position</p>
+    <form>
+        <!-- <personal information> -->
+        <lable for="Name"> full Name;</lable>
+        <input type="text" id="name" name="name" placeholder="enter your full name" required>
+    </br>
+        <label for="email">email;</label>
+        <input type="email" id="email" name="email" placeholder="enter your email"required>
+    </br> 
+        <label for="phone number">phone;</label>
+        <input type="number" id="phone" name="phone" placeholder="enter your phone number"required>
+    </br>
+        <label for="dob">date of birth</label>
+        <input type="date" id="dob" name="dob">
+    </br>
+        <label>gender;</label>
+        <input type="radio" id="male" name="gender" value="male">
+        <label for="male">male</label>
+        <input type="radio" id="female" name="gender" value="female">
+        <label for="female">female</label>
+        <input type="radio" id="other" name="gender" value="other">
+        <label for="other">otherr</label>
+   </br>
+         
+
+        <!-- <Address -->
+         <h2>Address</h2>
+         <label for="address"> full address</label>
+         <textarea id="address" name="address" row="5" cols="40" placeholder="enter your address"></textarea>
+   </br> 
+         <label for="city">city;</label>
+         <input type="text" id="city" name="city" placeholder="enter the city">
+   </br>
+         <label for="state">state;</label>
+         <input type="text" id="state" name="state" placeholder="enter the state">
+   </br>
+         <label for="pincode">pincode;</label>
+         <input type="text" id="pincode" name="pincode" placeholder="enter the pin code">
+   </br>
+        <!-- <EDUCATION -->
+         <label for="qualification">full qualification;</label>
+         <select id="qualification" name="qualification">
+         <option value=""></option>
+         <option value="12">12;</option>
+         <option value="diploma">diploma;</option>
+         <option value="btech">btech;</option>
+         <option value="bca">bca;</option>
+         <option value="b.com">b.com;</option>
+         <option value="bba">bba;</option>
+         <option value="mba">mba;</option>
+         <option value="other">other;</option>
+         
+         </select>
+    </br>
+        <label for="colloge">colloge university</label>
+        <input type="text" id="colloge" name="colloge" placeholder="enter the colloge/university name">
+    </br>
+        <label for="cgpa">cgpa/percentage</label>
+        <input type="text" id="cgpa" name="cgpa" placeholder="enter the cgpa or percentage">
+    </br> 
+        <!-- <JOB INFORMATION -->
+        <h2>JOB INFORMATION</h2>
+        <label for="position">position applyling for;</label>
+        <select id="position" name="position">
+        <option value=""> select position</option>
+        <option value="fronted">fronted developer</option>
+        <option value="backend">backend developer</option>
+        <option value="full stack">full stack developer</option>
+        <option value="software">software developer</option>
+        <option value="data"> data analysticr</option>
+        <option value="datalystic">datalystic developer</option>
+        </select>
+    </br>
+        <label for="experiences">work experiences</label>
+        <select id="experiences" name="experiences">
+        <option value="">select experiences</option>
+        <option value="1">1 year</option>
+        <option value="2">2 year</option>
+        <option value="3">3 year</option>
+        <option value="4">4 year</option>
+        <option value="5">5 year</option>
+        <option value="6">6year</option>
+        <option value="7">7 year</option>
+        <option value="8">8+ year</option>
+
+        </select>
+    </br>
+        <!-- <SKILL -->
+         <h2>SKILLS</h2>
+         <input type="checkbook" id="html" name="skills" value=" html">
+         <label for="html">html</label>
+         <input type="checkbox" id="css" name="skills" value="css">
+         <label for="css">css</label>
+         <input type="checkbox" id="javascript" name="skills" value="javascript">
+         <label for="javascript">javascript</label>
+         <input type="checkbox" id="cpp" name="skills" value="cpp">
+         <label for="cpp">cpp</label>
+         <input type="checkbox" id="phython" name="skills" value="phython">
+         <label for="phython">phython</label>
+</br>
+         <!-- <RESUME -->
+          <h2>RESUME</h2>
+          <label for="resume">resume upload;</label>
+          <input type="file" id="resume" name="resume" accept=".pfd,.doc,.docx">
+</br> 
+        <!-- <cover letter -->
+         <h2>COVER LETTER</h2>
+         <label for="message">why should be hire you?</label>
+</br>
+        <textarea id="message" name="message" row="5" cols="10"
+        placeholder="write your answer here ...."></textarea>
+</br>
+        <!-- <TERMS -->
+         <h2>TERMS</h2>
+         <input type="checkbox" id="terms"required>
+         <label for="terms">i agree to the terms and conditions.</label>
+</br> 
+        <!-- <button -->
+         <h2>BUTTON</h2>
+         <button type="sumbit">sumbit application</button>
+         <button type="reset">reset form</button>
+       
+    </form>
+
+    
+</body>
+</html>
